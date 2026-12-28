@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/assets">
+        <file>Resources/Images/Ammos.png</file>
+        <file>Resources/Images/Block.png</file>
+        <file>Resources/Images/Crack_Block.png</file>
+        <file>Resources/Images/Ghost.png</file>
+        <file>Resources/Images/Kursor.png</file>
+        <file>Resources/Images/Laser.png</file>
+        <file>Resources/Images/Mine.png</file>
+        <file>Resources/Images/Platform.png</file>
+        <file>Resources/Images/player_heart.png</file>
+        <file>Resources/Images/GG.png</file>
+        <file>Resources/Images/Heal.png</file>
+        <file>Resources/Images/Wall.png</file>
+        <file>Resources/Sounds/damage.mp3</file>
+        <file>Resources/Sounds/hodba.mp3</file>
+        <file>Resources/Sounds/music_1.mp3</file>
+        <file>Resources/Sounds/music_2.mp3</file>
+        <file>Resources/Sounds/podbor.mp3</file>
+        <file>Resources/Sounds/posle_quiz.mp3</file>
+        <file>Resources/Sounds/postavil.mp3</file>
+        <file>Resources/Sounds/poyavlenie.mp3</file>
+        <file>Resources/Sounds/slomal.mp3</file>
+        <file>Resources/Sounds/udar.mp3</file>
+        <file>Resources/Sounds/vistrel.mp3</file>
+        <file>Resources/Sounds/vzriv.mp3</file>
+        <file>Resources/Sounds/laser.mp3</file>
+    </qresource>
+</RCC>
